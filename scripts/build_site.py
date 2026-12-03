@@ -202,6 +202,10 @@ def page(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(t['site_title'])}</title>
 <meta name="description" content="{esc(t['tagline'])}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<meta name="theme-color" content="#0a0b0d">
 <link rel="stylesheet" href="{'../' if rtl else ''}assets/style.css">
 </head>
 <body>
