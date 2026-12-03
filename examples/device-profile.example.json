@@ -1,0 +1,48 @@
+{
+  "product": {
+    "name": "Sahm Home Hub",
+    "kind": "device",
+    "markets": ["SA", "AE", "EG"],
+    "entity_countries": ["SA"],
+    "features": {
+      "voip_pstn": false,
+      "user_generated_content": false,
+      "accounts": true,
+      "in_app_payments": false,
+      "direct_marketing": false,
+      "health_data": false
+    }
+  },
+  "privacy": {
+    "policy_url": "https://example.com/privacy",
+    "consent_flow": true,
+    "consent_withdrawal": true,
+    "consent_records": true,
+    "breach_process": true,
+    "records_of_processing": true,
+    "retention_policy": true,
+    "controller_licence": {"EG": true},
+    "local_representative": {"EG": false},
+    "marketing_optout": true
+  },
+  "devices": {
+    "radio": true,
+    "models": ["HH-100"],
+    "type_approval": {"SA": true, "AE": true, "EG": false},
+    "tar_mark": true,
+    "arabic_manual": true,
+    "arabic_label": true,
+    "imei_registered": false
+  },
+  "commerce": {
+    "sells_goods": false,
+    "commercial_register": {},
+    "invoice": false,
+    "returns_policy": false,
+    "arabic_product_data": true
+  },
+  "stores": {
+    "apple": {"listed": false, "localizations": []},
+    "google": {"listed": false, "localizations": []}
+  }
+}

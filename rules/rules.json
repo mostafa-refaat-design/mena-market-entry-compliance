@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "name": "MENA market-entry compliance pack",
+    "version": "1.0.0",
+    "checked": "2026-12-03",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "scope": "Rules that get an app or a connected device rejected, blocked or fined when entering Saudi Arabia, the UAE and Egypt.",
+    "method": "Every rule below was read on the regulator's own page or PDF. Quotes are copied from the source. Where a source is Arabic, the quote is Arabic. Rules we could not verify were left out."
+  },
+  "markets": {
+    "SA": {
+      "en": "Saudi Arabia",
+      "ar": "السعودية",
+      "regulators": "CST, SASO, SDAIA, Ministry of Commerce"
+    },
+    "AE": {
+      "en": "United Arab Emirates",
+      "ar": "الإمارات",
+      "regulators": "TDRA, National Media Authority, UAE Data Office, Ministry of Economy"
+    },
+    "EG": {
+      "en": "Egypt",
+      "ar": "مصر",
+      "regulators": "NTRA, Personal Data Protection Centre, Consumer Protection Agency"
+    },
+    "ALL": {
+      "en": "Both app stores",
+      "ar": "متجرا التطبيقات",
+      "regulators": "Apple App Review, Google Play"
+    }
+  },
+  "areas": {
+    "devices": {
+      "en": "Devices and telecom equipment",
+      "ar": "الأجهزة ومعدات الاتصالات"
+    },
+    "services": {
+      "en": "Licensed services (voice, VoIP)",
+      "ar": "الخدمات المرخّصة (الصوت و VoIP)"
+    },
+    "data": {
+      "en": "Personal data",
+      "ar": "البيانات الشخصية"
+    },
+    "content": {
+      "en": "Content rules",
+      "ar": "قواعد المحتوى"
+    },
+    "commerce": {
+      "en": "Selling and consumer rights",
+      "ar": "البيع وحقوق المستهلك"
+    },
+    "stores": {
+      "en": "Store listing and review",
+      "ar": "صفحة المتجر والمراجعة"
+    },
+    "localization": {
+      "en": "Arabic and localization",
+      "ar": "العربية والتوطين"
+    }
+  },
+  "rules": [
+    {
+      "id": "SA-01",
+      "market": "SA",
+      "area": "devices",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "CST equipment licensing and certificate of conformity",
+      "title_ar": "ترخيص الأجهزة وشهادة المطابقة من CST",
+      "en": "Telecom and IT equipment sold, imported or cleared in Saudi Arabia needs a CST equipment licence and a certificate of conformity to the CST technical specifications. The regulation sets the conditions for import and customs clearance.",
+      "ar": "أجهزة الاتصالات وتقنية المعلومات التي تُباع أو تُستورد أو تُخلَّص جمركيًا في السعودية تحتاج ترخيصًا من هيئة الاتصالات والفضاء والتقنية (CST) وشهادة مطابقة للمواصفات الفنية الصادرة عنها، وتحدد اللائحة شروط الاستيراد والتخليص الجمركي.",
+      "source": {
+        "name_en": "CST - Regulations for Licensing of Telecommunications and Information Technology Equipment (Decision 532/1445, 08/02/2024)",
+        "name_ar": "هيئة الاتصالات والفضاء والتقنية - تنظيمات تراخيص أجهزة الاتصالات وتقنية المعلومات (قرار 532/1445)",
+        "url": "https://www.cst.gov.sa/en/regulations-and-licenses/regulations/regulations-for-licensing-of-telecommunications-and-information-technology-equipment-1582",
+        "quote": "The document aims to regulate the Licensing of Telecommunications and Information Technology Equipment used in the Kingdom. With a statement of the conditions for import and clearance and their procedures, and specifying the requirements for obtaining a certificate of conformity to the technical specifications issued by CST",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-02",
+      "market": "SA",
+      "area": "devices",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "Arabic marking data on telecom and IT products",
+      "title_ar": "البيانات الإيضاحية بالعربية على منتجات الاتصالات وتقنية المعلومات",
+      "en": "ICT products must carry the marking data the SASO technical regulation requires: supplier name and details, trademark, manufacturer name and details, model, country of origin and use warnings. The data must be in Arabic; another language may be added, but the Arabic text governs.",
+      "ar": "يجب أن تحمل منتجات الاتصالات وتقنية المعلومات البيانات الإيضاحية التي تشترطها اللائحة الفنية السعودية: اسم المورد وبياناته، العلامة التجارية، اسم المصنع وبياناته، الموديل الصناعي، بلد المنشأ، وتحذيرات الاستخدام. وتكون البيانات باللغة العربية، ويجوز إضافة لغة أخرى على أن تكون العبرة بما كُتب بالعربية.",
+      "source": {
+        "name_en": "SASO - Technical Regulation for Telecommunications and IT Devices (م.إ 02-02-04-23-196), approved 28/12/2023, published in the Official Gazette 16/08/2024",
+        "name_ar": "الهيئة السعودية للمواصفات والمقاييس والجودة - اللائحة الفنية لأجهزة الاتصالات وتقنية المعلومات (م.إ 02-02-04-23-196)",
+        "url": "https://www.saso.gov.sa/ar/Laws-And-Regulations/Technical_regulations/Documents/TR-Communications-and-Information-Technology-Devices.pdf",
+        "quote": "أن تكون البيانات باللغة العربية ويجوز كتابتها بلغة أخرى إضافة إلى اللغة العربية، وتكون العبرة بما دون باللغة العربية",
+        "quote_lang": "ar"
+      }
+    },
+    {
+      "id": "SA-03",
+      "market": "SA",
+      "area": "services",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "Virtual voice services (VoIP) permit",
+      "title_ar": "تصريح الخدمات الصوتية الافتراضية (VVSP)",
+      "en": "An app that lets users in Saudi Arabia make or receive calls to or from public telephone networks (PSTN, E.164 numbering) over IP is providing virtual voice services and needs a CST VVSP permit. Required documents and information are submitted in Arabic; the permit costs SAR 15,000 and the service takes about 15 working days.",
+      "ar": "التطبيق الذي يتيح للمستخدمين في السعودية إجراء أو استقبال مكالمات إلى/من شبكات الهاتف العام (PSTN بترقيم E.164) عبر بروتوكول الإنترنت يُعدّ مقدّم خدمة صوتية افتراضية ويحتاج تصريح VVSP من CST. تُقدَّم المستندات والمعلومات المطلوبة بالعربية، ورسوم التصريح 15,000 ريال، ومدة الخدمة نحو 15 يوم عمل.",
+      "source": {
+        "name_en": "CST - Permit to provide virtual voice services (VVSP), on the National Platform",
+        "name_ar": "هيئة الاتصالات والفضاء والتقنية - تصريح تقديم الخدمات الصوتية الافتراضية VVSP",
+        "url": "https://www.cst.gov.sa/en/business/services/Permit-to-provide-virtual-voice-services-VVSP",
+        "quote": "The permit enables the provision of virtual voice services that allow end users in the Kingdom of Saudi Arabia to receive and make virtual voice telephone calls to and from Public Telephone Networks (PSTN) using the international standard numbering format (E.164) over Internet Protocol through public telecommunications networks in the Kingdom of the providers Licensed service in accordance with the commissions's regulations.",
+        "quote_lang": "en"
+      },
+      "note_en": "Service details (fee, 15 working days, documents in Arabic) are listed on the National Platform service page: https://my.gov.sa/en/services/25559",
+      "note_ar": "تفاصيل الخدمة (الرسوم، 15 يوم عمل، تقديم المستندات بالعربية) على صفحة الخدمة في المنصة الوطنية: https://my.gov.sa/en/services/25559"
+    },
+    {
+      "id": "SA-04",
+      "market": "SA",
+      "area": "data",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "Consent must be free, documented and per purpose",
+      "title_ar": "الموافقة يجب أن تكون حرة وموثقة ولكل غرض على حدة",
+      "en": "Under the PDPL implementing regulation, consent is obtained in any appropriate form including electronic means, must be freely given and not obtained by misleading methods, and must be documented in a way that can be verified later. A separate consent is needed for each processing purpose, and withdrawing consent must be as easy as giving it.",
+      "ar": "بموجب اللائحة التنفيذية لنظام حماية البيانات الشخصية، تُؤخذ الموافقة بأي وسيلة مناسبة بما فيها الوسائل الإلكترونية، ويجب أن تكون حرة وغير ناتجة عن أساليب مضللة، وأن تُوثَّق بما يسمح بالتحقق منها لاحقًا. وتُطلب موافقة منفصلة لكل غرض معالجة، ويكون سحب الموافقة بسهولة إعطائها.",
+      "source": {
+        "name_en": "SDAIA - Implementing Regulation of the Personal Data Protection Law, Articles 11-12",
+        "name_ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي - اللائحة التنفيذية لنظام حماية البيانات الشخصية، المادتان 11 و12",
+        "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf",
+        "quote": "The Controller shall obtain Data Subject's consent to Process their Data in any appropriate form or means, including written or verbal consent or electronic means ... e) A separate consent shall be obtained for each Processing purpose.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-05",
+      "market": "SA",
+      "area": "data",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "Breach notification within 72 hours",
+      "title_ar": "الإبلاغ عن تسريب البيانات خلال 72 ساعة",
+      "en": "The controller must notify the competent authority (SDAIA) within 72 hours of becoming aware of a personal data breach that may harm data subjects, with the prescribed content. Data subjects must be notified without undue delay where the breach may cause them damage.",
+      "ar": "على المتحكم إبلاغ الجهة المختصة (سدايا) خلال مدة لا تتجاوز 72 ساعة من علمه بحادثة تسريب البيانات الشخصية التي قد تُلحق ضررًا بأصحابها، مع البيانات المحددة في اللائحة. ويُبلَّغ أصحاب البيانات دون تأخير إذا كان التسريب قد يسبب لهم ضررًا.",
+      "source": {
+        "name_en": "SDAIA - Implementing Regulation of the PDPL, Article 24",
+        "name_ar": "سدايا - اللائحة التنفيذية لنظام حماية البيانات الشخصية، المادة 24",
+        "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf",
+        "quote": "The Controller shall notify the Competent Authority within a delay not exceeding (72) hours of becoming aware of the incident, if such incident potentially causes harm to the Personal Data, or to Data Subject or conflict with their rights or interests.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-06",
+      "market": "SA",
+      "area": "data",
+      "severity": "risk",
+      "applies_to": "both",
+      "title_en": "Processing records, DPO and impact assessment",
+      "title_ar": "سجلات المعالجة ومسؤول حماية البيانات وتقييم الأثر",
+      "en": "Keep written records of processing activities and retain them until five years after processing ends. Appoint a data protection officer where the activity involves regular and systematic monitoring or sensitive data. Prepare a documented impact assessment for sensitive data or when linking two or more datasets.",
+      "ar": "احتفظ بسجلات مكتوبة لأنشطة معالجة البيانات الشخصية، واحفظها حتى خمس سنوات بعد انتهاء المعالجة. وعيّن مسؤولًا لحماية البيانات إذا كانت الأنشطة تعتمد على مراقبة منتظمة ومنهجية أو على بيانات حساسة. وأعدّ تقييم أثر موثقًا للبيانات الحساسة أو عند الربط بين مجموعتي بيانات أو أكثر.",
+      "source": {
+        "name_en": "SDAIA - Implementing Regulation of the PDPL, Articles 25, 32 and 33",
+        "name_ar": "سدايا - اللائحة التنفيذية، المواد 25 و32 و33",
+        "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf",
+        "quote": "The Controller shall keep a record of Personal Data Processing activities during all the period Personal Data is being processed, and till to five years after the date of end of any Personal Data Processing activity.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-07",
+      "market": "SA",
+      "area": "data",
+      "severity": "risk",
+      "applies_to": "both",
+      "title_en": "National Register of Controllers",
+      "title_ar": "السجل الوطني للمتحكمين",
+      "en": "The PDPL implementing regulation leaves registration in the National Register of Controllers to rules SDAIA issues, which define which controllers must register. Check your activity against the current registration rules before launch.",
+      "ar": "أحالت اللائحة التنفيذية لنظام حماية البيانات الشخصية تنظيم التسجيل في السجل الوطني للمتحكمين إلى قواعد تصدرها سدايا تحدد المتحكمين الملزمين بالتسجيل. تحقق من نشاطك مقابل قواعد التسجيل السارية قبل الإطلاق.",
+      "source": {
+        "name_en": "SDAIA - Implementing Regulation of the PDPL, Article 34",
+        "name_ar": "سدايا - اللائحة التنفيذية، المادة 34",
+        "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf",
+        "quote": "The Competent Authority shall issue the rules for registration in the National Register of Controllers, provided that the rules include Controllers that are required to register.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-08",
+      "market": "SA",
+      "area": "data",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "Direct marketing needs consent and a stop mechanism",
+      "title_ar": "التسويق المباشر يحتاج موافقة ووسيلة إيقاف",
+      "en": "Before processing personal data for direct marketing, obtain consent and provide a way for the person to stop receiving marketing material whenever they want, as simple as the way they opted in. Marketing messages must identify the sender, and marketing must stop without undue delay after consent is withdrawn.",
+      "ar": "قبل معالجة البيانات الشخصية للتسويق المباشر، احصل على الموافقة ووفّر وسيلة لإيقاف استقبال المواد التسويقية في أي وقت، بسهولة مماثلة لوسيلة الموافقة. ويجب أن تُظهر الرسائل التسويقية هوية المرسل، وأن يتوقف التسويق دون تأخير بعد سحب الموافقة.",
+      "source": {
+        "name_en": "SDAIA - Implementing Regulation of the PDPL, Article 29",
+        "name_ar": "سدايا - اللائحة التنفيذية، المادة 29",
+        "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf",
+        "quote": "b) Provide a mechanism that enables the Data Subject to halt the reception of marketing material whenever desired, and ensure that the procedure for halting the reception such material are as simple and easy the procedure to obtain the consent to receive the material",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-09",
+      "market": "SA",
+      "area": "commerce",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "An e-shop must be registered in the Commercial Register",
+      "title_ar": "المتجر الإلكتروني يجب أن يُسجَّل في السجل التجاري",
+      "en": "A merchant selling through an e-shop must register the e-shop in the Commercial Register under the Commercial Register Law. E-shop authentication (formerly Maroof) is handled through the Business Platform.",
+      "ar": "على التاجر الذي يبيع عبر متجر إلكتروني تسجيل متجره في السجل التجاري وفقًا لنظام السجل التجاري. ويتم توثيق المتاجر الإلكترونية (بدلًا من منصة معروف سابقًا) عبر المنصة الموحدة للأعمال.",
+      "source": {
+        "name_en": "Saudi E-Commerce Law, Article 15 (official English text published by MISA)",
+        "name_ar": "نظام التجارة الإلكترونية السعودي، المادة 15",
+        "url": "https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf",
+        "quote": "A merchant shall register his e-shop in the Commercial Register pursuant to the Law of Commercial Register. The Regulations shall specify the necessary requirements.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "SA-10",
+      "market": "SA",
+      "area": "commerce",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Electronic advertisements are binding and must disclose the seller",
+      "title_ar": "الإعلان الإلكتروني ملزم ويجب أن يفصح عن مقدّم الخدمة",
+      "en": "An electronic advertisement is an integral part of the contract and is legally binding. It must include the name of the product or service, the service provider's name and identifying characteristic (unless registered with an e-shop authentication entity), and contact information. False offers, misleading claims and counterfeit marks are prohibited.",
+      "ar": "الإعلان الإلكتروني جزء من العقد وملزم قانونًا. ويجب أن يتضمن اسم المنتج أو الخدمة، واسم مقدم الخدمة وسمته المميزة (ما لم يكن مسجلًا لدى جهة توثيق المتاجر الإلكترونية)، وبيانات التواصل. ويُحظر كل عرض كاذب أو بيان أو ادعاء مضلل أو علامة مقلدة.",
+      "source": {
+        "name_en": "Saudi E-Commerce Law, Articles 10 and 11",
+        "name_ar": "نظام التجارة الإلكترونية، المادتان 10 و11",
+        "url": "https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf",
+        "quote": "1. An electronic advertisement shall be deemed an integral part of the contract, and shall be legally binding.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-01",
+      "market": "AE",
+      "area": "devices",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "TDRA registration and type approval before sale",
+      "title_ar": "التسجيل والاعتماد النوعي لدى TDRA قبل البيع",
+      "en": "Manufacturers and suppliers of telecom equipment must be registered with TDRA and hold a registration certificate (valid 5 years). Registered equipment needs TDRA type approval before it is offered or sold in the UAE; the approval certificate lasts 3 years.",
+      "ar": "على مصنّعي وموردي أجهزة الاتصالات التسجيل لدى هيئة تنظيم الاتصالات والحكومة الرقمية (TDRA) والحصول على شهادة تسجيل صالحة 5 سنوات. ويحتاج الجهاز المسجل اعتمادًا نوعيًا من الهيئة قبل عرضه أو بيعه في الدولة، وشهادة الاعتماد صالحة 3 سنوات.",
+      "source": {
+        "name_en": "TDRA - Telecommunications Equipment Type Approval Regime, Version 3.0 (09 May 2022), sections 3 and 4",
+        "name_ar": "هيئة تنظيم الاتصالات والحكومة الرقمية - لائحة الاعتماد النوعي لأجهزة الاتصالات، الإصدار 3.0",
+        "url": "https://tdra.gov.ae/-/media/About/Type-approval-PDF/Type-Approval-28102022/Item-73--Type-approval-regulation-21-EN.ashx",
+        "quote": "The registered manufacturer, importer or distributor of Telecommunications Equipment shall seek TDRA’s approval for the same before being offered or sold in the UAE according to the TDRA-approved Technical Standards and accreditation requirements.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-02",
+      "market": "AE",
+      "area": "devices",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "TAR conformity mark on the equipment",
+      "title_ar": "علامة المطابقة على الجهاز",
+      "en": "The registered manufacturer or importer must provide the TDRA Declaration of Conformity Card (TAR conformity mark) on the equipment before it is put on the market.",
+      "ar": "على المصنّع أو المستورد المسجل وضع بطاقة إقرار المطابقة (علامة المطابقة) الصادرة عن الهيئة على الجهاز قبل طرحه في السوق.",
+      "source": {
+        "name_en": "TDRA - Type Approval Regime, section 4.8",
+        "name_ar": "لائحة الاعتماد النوعي، البند 4.8",
+        "url": "https://tdra.gov.ae/-/media/About/Type-approval-PDF/Type-Approval-28102022/Item-73--Type-approval-regulation-21-EN.ashx",
+        "quote": "The Registered Manufacturer or Importer of Telecommunications Equipment shall provide TDRA Declaration of Conformity Card (TAR Conformity Mark) on the Equipment",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-03",
+      "market": "AE",
+      "area": "devices",
+      "severity": "risk",
+      "applies_to": "device",
+      "title_en": "Customs clearance permission for imported equipment",
+      "title_ar": "تصريح التخليص الجمركي للأجهزة المستوردة",
+      "en": "Customs clearance for a shipment of telecom equipment is an official permission issued by TDRA to UAE customs entities. Plan for it before shipping commercial quantities.",
+      "ar": "التخليص الجمركي لشحنة أجهزة اتصالات هو تصريح رسمي تصدره الهيئة للجهات الجمركية في الدولة. احسبه في خطتك قبل شحن كميات تجارية.",
+      "source": {
+        "name_en": "TDRA - Type Approval Regime, section 5 (Custom Clearance)",
+        "name_ar": "لائحة الاعتماد النوعي، البند 5",
+        "url": "https://tdra.gov.ae/-/media/About/Type-approval-PDF/Type-Approval-28102022/Item-73--Type-approval-regulation-21-EN.ashx",
+        "quote": "Customs Clearance: an official permission issued by TDRA to UAE customs entities for the release of an imported Telecommunications Equipment shipment.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-04",
+      "market": "AE",
+      "area": "services",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "VoIP over public networks is for licensed operators",
+      "title_ar": "خدمات VoIP عبر الشبكات العامة مقصورة على المرخّص لهم",
+      "en": "Providing VoIP services over public telecommunication networks requires a licence under the telecom law, and TDRA's policy states it does not intend to issue further licences for that. A licensee may block a VoIP service offered by an unlicensed provider. VoIP inside a closed group network is outside the policy.",
+      "ar": "تقديم خدمات VoIP عبر شبكات الاتصالات العامة يحتاج ترخيصًا وفق قانون الاتصالات، وسياسة الهيئة تنص على أنها لا تعتزم إصدار تراخيص أخرى لذلك. ويحق للمرخّص حجب خدمة VoIP يقدمها غير مرخّص. أما VoIP داخل شبكة مجموعة مغلقة فخارج نطاق السياسة.",
+      "source": {
+        "name_en": "TDRA - Regulatory Policy, Voice over Internet Protocol, Version 2.0 (30 December 2009), section 3",
+        "name_ar": "هيئة تنظيم الاتصالات - السياسة التنظيمية لخدمات VoIP، الإصدار 2.0 (30 ديسمبر 2009)، البند 3",
+        "url": "https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Voice-over-internet-protocol-Regulatory-policy-pdf.ashx",
+        "quote": "Where a Licensee believes that a VoIP Service is being provided by a person not licensed to do so under the Law, over a Public Telecommunication Network operated by that Licensee, that Licensee will be entitled to block that VoIP Service",
+        "quote_lang": "en"
+      },
+      "note_en": "The policy dates from 2009 and is still the published VoIP policy. Confirm with TDRA before shipping a calling feature in the UAE.",
+      "note_ar": "السياسة صادرة عام 2009 وما زالت المنشورة بشأن VoIP. تحقق مع الهيئة قبل إطلاق ميزة اتصال صوتي في الإمارات."
+    },
+    {
+      "id": "AE-05",
+      "market": "AE",
+      "area": "content",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "Prohibited content categories are filtered at network level",
+      "title_ar": "فئات المحتوى المحظور تُحجب على مستوى الشبكة",
+      "en": "TDRA's Internet Access Management policy defines prohibited content categories (including pornography and nudity, gambling, drugs, and terrorism-related content) that licensees must block. Content and services in those categories are unreachable for users in the UAE whatever the app store listing says.",
+      "ar": "تحدد سياسة إدارة الوصول إلى الإنترنت لدى الهيئة فئات المحتوى المحظور (ومنها الإباحية والعري، والمقامرة، والمخدرات، والمحتوى المرتبط بالإرهاب) التي يجب على المرخّص حجبها. والمحتوى والخدمات في هذه الفئات لا تصل إليها للمستخدمين في الإمارات مهما كان وصف التطبيق في المتجر.",
+      "source": {
+        "name_en": "TDRA - Internet Access Management Regulatory Policy",
+        "name_ar": "هيئة تنظيم الاتصالات والحكومة الرقمية - السياسة التنظيمية لإدارة الوصول إلى الإنترنت",
+        "url": "https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Internet-Access-Managment---Regulatory-Policy-pdf",
+        "quote": "Prohibited Content is Internet Content that is unacceptable and contrary to the public interest, public morality, public order, public and national security, Islamic morality or any prohibited matter according to any laws, regulations, procedures or requirements applicable in the UAE",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-06",
+      "market": "AE",
+      "area": "content",
+      "severity": "risk",
+      "applies_to": "both",
+      "title_en": "UAE Media Content Standards",
+      "title_ar": "معايير المحتوى الإعلامي في الإمارات",
+      "en": "The National Media Authority's Media Content Standards apply to published media content, including advertising. They cover respect for religion and the state's system and symbols, no sectarian or tribal incitement, no false news or rumours, privacy, age ratings, and children's rights. Advertising must respect the culture, identity and values of the UAE.",
+      "ar": "تسري معايير المحتوى الإعلامي الصادرة عن الهيئة الوطنية للإعلام على المحتوى الإعلامي المنشور بما فيه الإعلانات، وتشمل احترام الدين ونظام الدولة ورموزها، وعدم إثارة النعرات الطائفية أو القبلية، وعدم نشر الأخبار الكاذبة أو الشائعات، والخصوصية، والتصنيف العمري، وحقوق الطفل. ويجب أن يحترم الإعلان ثقافة الدولة وهُويتها وقيمها.",
+      "source": {
+        "name_en": "UAE National Media Authority - Media Content Standards",
+        "name_ar": "الهيئة الوطنية للإعلام - معايير المحتوى الإعلامي",
+        "url": "https://www.nmo.gov.ae/en/uae/media-content-standards",
+        "quote": "The content of the advertisement shall respect the culture, identity, and values of the UAE.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-07",
+      "market": "AE",
+      "area": "data",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "PDPL consent and lawful processing",
+      "title_ar": "الموافقة والمعالجة المشروعة وفق قانون حماية البيانات",
+      "en": "The UAE PDPL (Federal Decree-Law 45/2021, in force since 2 January 2022) prohibits processing personal data without consent except in listed cases, requires consent to be clear, simple, unambiguous and easily withdrawn, and requires processing to be fair, transparent, purpose-limited and secure.",
+      "ar": "يحظر قانون حماية البيانات الشخصية الاتحادي (المرسوم بقانون 45 لسنة 2021، الساري من 2 يناير 2022) معالجة البيانات الشخصية دون موافقة إلا في الحالات المحددة، ويشترط أن تكون الموافقة واضحة وبسيطة وغير غامضة وسهلة السحب، وأن تكون المعالجة عادلة وشفافة ومحصورة بالغرض وآمنة.",
+      "source": {
+        "name_en": "UAE Federal Decree-Law No. 45 of 2021 on Personal Data Protection, Articles 4, 5 and 6",
+        "name_ar": "المرسوم بقانون اتحادي رقم 45 لسنة 2021 في شأن حماية البيانات الشخصية، المواد 4 و5 و6",
+        "url": "https://www.uaelegislation.gov.ae/en/legislations/1972",
+        "quote": "It is prohibited to process Personal Data without the consent of its owner. The following cases shall be excluded from such prohibition",
+        "quote_lang": "en"
+      },
+      "note_en": "The executive regulations that set procedural deadlines were not published on the legislation portal when this pack was checked; confirm current implementing rules before relying on deadlines.",
+      "note_ar": "اللائحة التنفيذية التي تحدد المواعيد الإجرائية لم تكن منشورة على بوابة التشريعات عند التحقق من هذه الحزمة؛ تحقق من القواعد التنفيذية السارية قبل الاعتماد على أي مواعيد."
+    },
+    {
+      "id": "AE-08",
+      "market": "AE",
+      "area": "data",
+      "severity": "risk",
+      "applies_to": "both",
+      "title_en": "Breach reporting and processing records",
+      "title_ar": "الإبلاغ عن الحوادث وسجل المعالجة",
+      "en": "A controller must notify the UAE Data Office of a personal data breach that prejudices privacy, confidentiality or security, within the period and in the manner set by the executive regulations, and must keep a record of personal data including categories, authorised access, purposes, cross-border movement and security measures, and submit it to the Office on request.",
+      "ar": "على المتحكم إبلاغ مكتب البيانات الإماراتي بأي حادثة تسريب للبيانات الشخصية تمس الخصوصية أو السرية أو الأمن، خلال المدة وبالكيفية التي تحددها اللائحة التنفيذية، والاحتفاظ بسجل خاص بالبيانات الشخصية يشمل الفئات والأشخاص المصرح لهم بالوصول والأغراض والحركة عبر الحدود والتدابير الأمنية، وتقديمه للمكتب عند الطلب.",
+      "source": {
+        "name_en": "UAE Federal Decree-Law No. 45 of 2021, Articles 7 and 9",
+        "name_ar": "المرسوم بقانون اتحادي رقم 45 لسنة 2021، المادتان 7 و9",
+        "url": "https://www.uaelegislation.gov.ae/en/legislations/1972",
+        "quote": "Maintain a special record for Personal Data, provided that such record shall include the data of both the Controller and the Data Protection Officer, a description of the categories of Personal Data, details of the persons authorized to access the Personal Data",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "AE-09",
+      "market": "AE",
+      "area": "commerce",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Digital merchant duties and consumer rights",
+      "title_ar": "التزامات التاجر الرقمي وحقوق المستهلك",
+      "en": "Under Federal Decree-Law 14/2023 on trading through modern means of technology, the digital merchant must publish prices and fees for goods, logistics and payment, provide a detailed non-paper invoice, avoid misleading data, and respect consumer rights including clear presentation, secure payment, and the choice to refuse marketing. Consumers have a right to return goods or services under Article 7.",
+      "ar": "بموجب المرسوم بقانون اتحادي رقم 14 لسنة 2023 في شأن التجارة من خلال وسائل التقنية الحديثة، على التاجر الرقمي نشر أسعار السلع والخدمات ورسوم الخدمات اللوجستية والدفع، وتقديم فاتورة تفصيلية غير ورقية، وتجنب البيانات المضللة، واحترام حقوق المستهلك ومنها العرض الواضح والدفع الآمن وحق رفض التسويق. وللمستهلك حق إرجاع السلع أو الخدمات وفق المادة 7.",
+      "source": {
+        "name_en": "UAE Federal Decree-Law No. 14 of 2023 on Trading by Modern Technological Means, Articles 5, 6, 7 and 10",
+        "name_ar": "المرسوم بقانون اتحادي رقم 14 لسنة 2023 في شأن التجارة من خلال وسائل التقنية الحديثة، المواد 5 و6 و7 و10",
+        "url": "https://www.moet.gov.ae/documents/20121/0/Federal+Decree-Law+No.+14+of+2023+on+Trading+by+Modern+Technological+Means.pdf",
+        "quote": "Provide a detailed non-paper invoice of the purchase of goods and services through modern technological means.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "EG-01",
+      "market": "EG",
+      "area": "devices",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "NTRA type approval before selling telecom devices",
+      "title_ar": "الاعتماد النوعي من NTRA قبل بيع أجهزة الاتصالات",
+      "en": "Telecom devices need NTRA type approval for each model before they are sold in Egypt. The applicant files the documents for the model and submits test samples through NTRA's digital type-approval portal. NTRA publishes simplified, medium and complex procedure tracks depending on the device.",
+      "ar": "تحتاج أجهزة الاتصالات اعتمادًا نوعيًا من الجهاز القومي لتنظيم الاتصالات (NTRA) لكل موديل قبل بيعها في مصر. وتقدّم الشركة المتقدمة ملفات الموديل وعينات الاختبار عبر البوابة الرقمية لخدمات اعتماد النوع، وللجهاز مسارات إجراءات مبسطة ومتوسطة ومحكمة بحسب نوع الجهاز.",
+      "source": {
+        "name_en": "NTRA - Simplified procedures for type approval of telecom devices, file 1, issue 1/2026",
+        "name_ar": "الجهاز القومي لتنظيم الاتصالات - الإجراءات المبسطة لاعتماد النوع لأجهزة الاتصالات، ملف 1 إصدار 1/2026",
+        "url": "https://digital.tra.gov.eg/content/site/pages/TA-Docs/%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A8%D8%B3%D8%B7%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D9%88%D8%B9.pdf",
+        "quote": "تقوم الشركة المتقدمة بتقديم الملفات الموضحة في جدول 1 للموديل المراد اعتماده من خلال البوابة الرقمية لخدمات اعتماد النوع",
+        "quote_lang": "ar"
+      }
+    },
+    {
+      "id": "EG-02",
+      "market": "EG",
+      "area": "localization",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "Arabic user manual for consumer-facing devices",
+      "title_ar": "دليل مستخدم بالعربية للأجهزة الموجهة لعامة الناس",
+      "en": "The type-approval file must include an Arabic user manual for products aimed at the general public, such as home phones, mobile phones and home routers. This sits in the required-documents table of the type-approval procedure.",
+      "ar": "يجب أن يتضمن ملف الاعتماد النوعي دليل مستخدم باللغة العربية للمنتجات التي تستهدف عامة الناس، مثل التليفون المنزلي والتليفون المحمول والراوتر المنزلي. وهذا ضمن جدول الملفات المطلوبة في إجراءات الاعتماد النوعي.",
+      "source": {
+        "name_en": "NTRA - Simplified procedures for type approval, required documents table, item 9",
+        "name_ar": "NTRA - الإجراءات المبسطة لاعتماد النوع، جدول الملفات المطلوبة، البند 9",
+        "url": "https://digital.tra.gov.eg/content/site/pages/TA-Docs/%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A8%D8%B3%D8%B7%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D9%88%D8%B9.pdf",
+        "quote": "دليل المستخدم باللغة العربية (للمنتجات التي تستهدف عامة الناس كالتليفون المنزلي و التليفون المحمول و الراوتر المنزلي... إلخ)",
+        "quote_lang": "ar"
+      }
+    },
+    {
+      "id": "EG-03",
+      "market": "EG",
+      "area": "devices",
+      "severity": "blocker",
+      "applies_to": "device",
+      "title_en": "Mobile phones must be registered in the Telephony system",
+      "title_ar": "الهواتف المحمولة يجب تسجيلها في منظومة تليفوني",
+      "en": "Egypt runs a handset governance system: a mobile phone must be registered to keep working on Egyptian networks. The official Telephony app is the route to check a device, register it and pay any fees. Devices brought in for personal use get a 90-day window to register.",
+      "ar": "تطبق مصر منظومة حوكمة أجهزة التليفون المحمول: يجب تسجيل الهاتف ليستمر عمله على الشبكات المصرية، وتطبيق «تليفوني» الرسمي هو وسيلة الاستعلام والتسجيل وسداد الرسوم. والأجهزة الواردة للاستخدام الشخصي لها مهلة 90 يومًا للتسجيل.",
+      "source": {
+        "name_en": "Telephony (official handset registration system, Egypt)",
+        "name_ar": "تطبيق تليفوني - المنظومة الرسمية لتسجيل أجهزة التليفون المحمول",
+        "url": "https://www.telephony.gov.eg/",
+        "quote": "تطبيق تليفوني هو تطبيق سهل الاستخدام تم إطلاقه لتيسير عملية تسجيل وتقنين تشغيل أجهزة التليفون المحمول",
+        "quote_lang": "ar"
+      }
+    },
+    {
+      "id": "EG-04",
+      "market": "EG",
+      "area": "data",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "Controller or processor needs a licence or permit from the Centre",
+      "title_ar": "المتحكم أو المعالج يحتاج ترخيصًا أو تصريحًا من المركز",
+      "en": "Egypt's PDPL executive regulations require the person collecting personal data to hold a licence or permit as a controller or processor, and to obtain the Centre's approval of the mechanisms used to collect data and to take consent.",
+      "ar": "تلزم اللائحة التنفيذية لقانون حماية البيانات الشخصية في مصر من يجمع البيانات الشخصية بالحصول على ترخيص أو تصريح كمتحكم أو معالج، وبموافقة المركز على آليات جمع البيانات وآلية الحصول على موافقة صاحب البيانات.",
+      "source": {
+        "name_en": "Egypt - Executive Regulations of the Personal Data Protection Law (Ministerial Decree 816/2025), Article 2. Official Arabic text at pdpc.gov.eg; quote from the published English translation",
+        "name_ar": "مصر - اللائحة التنفيذية لقانون حماية البيانات الشخصية (قرار وزير الاتصالات 816 لسنة 2025)، المادة 2. النص العربي الرسمي على pdpc.gov.eg، والاقتباس من الترجمة الإنجليزية المنشورة",
+        "url": "https://pdpc.gov.eg/laws",
+        "quote": "The person collecting personal data shall hold a licence or permit as a controller or processor, without prejudice to the obligations imposed by the authorities competent for the practice of the activity.",
+        "quote_lang": "en"
+      },
+      "note_en": "English translation used for the quote: https://legalin.law/wp-content/uploads/2026/10/LegalIn-PDPL-Executive-Regulations-816-2025-English.pdf - the Arabic text is the authoritative one.",
+      "note_ar": "الترجمة الإنجليزية المستخدمة للاقتباس: https://legalin.law/wp-content/uploads/2026/10/LegalIn-PDPL-Executive-Regulations-816-2025-English.pdf - والنص العربي هو المرجع."
+    },
+    {
+      "id": "EG-05",
+      "market": "EG",
+      "area": "data",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "Consent records, retention and erasure",
+      "title_ar": "سجل الموافقات ومدة الاحتفاظ والإتلاف",
+      "en": "Data is not collected without consent and clear notice of purpose. Keep a secured electronic register of each consent with its date and form, the categories of data and their scope, and the retention period per category. Erase data immediately when the purpose ends and tell the data subject.",
+      "ar": "لا تُجمع البيانات دون موافقة وإعلام واضح بالغرض. واحتفظ بسجل إلكتروني مؤمّن لكل موافقة يشمل تاريخها وشكلها، وفئات البيانات ونطاق استخدامها، ومدة الاحتفاظ بكل فئة. وأتلف البيانات فور انتهاء الغرض وأبلغ صاحب البيانات.",
+      "source": {
+        "name_en": "Egypt - PDPL Executive Regulations, Article 2 (controls, procedures and policies) and Article 3",
+        "name_ar": "مصر - اللائحة التنفيذية، المادة 2 (الضوابط والإجراءات) والمادة 3",
+        "url": "https://pdpc.gov.eg/laws",
+        "quote": "Relying, in work policies, on keeping a secured electronic register recording the following: The consent of the data subject, the date on which it was given, and the form in which it was given.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "EG-06",
+      "market": "EG",
+      "area": "data",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Foreign controllers appoint a local representative",
+      "title_ar": "المتحكم الأجنبي يعيّن ممثلًا محليًا",
+      "en": "A controller located outside Egypt with no branch or representative office in the country must appoint a representative in Egypt, through a company branch or an office acting on its behalf.",
+      "ar": "على المتحكم الموجود خارج مصر وليس له فرع أو مكتب تمثيلي في البلاد أن يعيّن ممثلًا في مصر، من خلال فرع للشركة أو مكتب يعمل نيابة عنه.",
+      "source": {
+        "name_en": "Egypt - PDPL Executive Regulations, Article 3 (First, item 6)",
+        "name_ar": "مصر - اللائحة التنفيذية، المادة 3 (أولًا، البند 6)",
+        "url": "https://pdpc.gov.eg/laws",
+        "quote": "A controller located outside the Arab Republic of Egypt that has no branch or representative office in the country shall appoint a representative in the country through a branch of the company or an office acting on its behalf or representing it",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "EG-07",
+      "market": "EG",
+      "area": "commerce",
+      "severity": "blocker",
+      "applies_to": "both",
+      "title_en": "Product data in Arabic and the supplier's identity on documents",
+      "title_ar": "بيانات المنتج بالعربية وبيانات المورد في المستندات",
+      "en": "Consumer protection law requires the producer or importer to state the required product data clearly, in Arabic (other languages may be added if Arabic is one of them), in a way that is hard to remove, on the product or its label. The supplier must state its identifying data on all documents it issues, including electronic documents.",
+      "ar": "يلزم قانون حماية المستهلك المنتج أو المستورد ببيان بيانات المنتج المطلوبة بوضوح وباللغة العربية (ويجوز إضافة لغات أخرى بشرط أن تكون العربية إحداها)، وبما يصعب إزالته، على المنتج أو على الملصق. وعلى المورد بيان بياناته التعريفية في كل المستندات التي يصدرها بما فيها المستندات الإلكترونية.",
+      "source": {
+        "name_en": "Egypt - Consumer Protection Law No. 181 of 2018, Articles 13 and 14",
+        "name_ar": "مصر - قانون حماية المستهلك رقم 181 لسنة 2018، المادتان 13 و14",
+        "url": "https://www.wipo.int/wipolex/en/text/492389",
+        "quote": "1. The data shall be written in Arabic, and may be written in two or more languages provided that one of them is Arabic",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-01",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "Apple: local law is your responsibility",
+      "title_ar": "آبل: الالتزام بالقانون المحلي مسؤوليتك",
+      "en": "App Review states that apps must comply with all legal requirements in every location where they are made available. A listing in Saudi Arabia, the UAE or Egypt therefore carries the local rules in this pack, whether or not Apple checks them.",
+      "ar": "تنص إرشادات مراجعة التطبيقات على أن التطبيق يجب أن يلتزم بكل المتطلبات القانونية في كل مكان يتاح فيه. لذا فإن إتاحة تطبيقك في السعودية أو الإمارات أو مصر تُخضعه للقواعد المحلية في هذه الحزمة، سواء تحققت منها آبل أم لا.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 5.0 Legal",
+        "name_ar": "إرشادات مراجعة متجر التطبيقات من آبل، البند 5.0",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "Apps must comply with all legal requirements in any location where you make them available (if you're not sure, check with a lawyer).",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-02",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "Apple: consent, purpose strings and withdrawal",
+      "title_ar": "آبل: الموافقة وأوصاف الصلاحيات وسحب الموافقة",
+      "en": "Apps that collect user or usage data must secure consent, must not make paid functionality depend on granting data access, and must give an easily accessible way to withdraw consent. Purpose strings must describe the use of the data clearly.",
+      "ar": "التطبيقات التي تجمع بيانات المستخدم أو بيانات الاستخدام يجب أن تحصل على موافقة، وألا تربط الوظائف المدفوعة بمنح الوصول إلى البيانات، وأن توفر وسيلة سهلة لسحب الموافقة. ويجب أن تصف حقول الغرض استخدام البيانات بوضوح.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 5.1.1(ii) Permission",
+        "name_ar": "إرشادات المراجعة، البند 5.1.1(ii)",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "Apps that collect user or usage data must secure user consent for the collection, even if such data is considered to be anonymous at the time of or immediately following collection. Paid functionality must not be dependent on or require a user to grant access to this data. Apps must also provide the customer with an easily accessible and understandable way to withdraw consent.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-03",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "Apple: user-generated content needs moderation tools",
+      "title_ar": "آبل: المحتوى الذي ينشئه المستخدمون يحتاج أدوات إشراف",
+      "en": "Apps that let users create, upload or share content, including AI content creation apps, must include a method for filtering objectionable material, a mechanism to report offensive content with timely responses, the ability to block abusive users, and published contact information.",
+      "ar": "التطبيقات التي تتيح للمستخدمين إنشاء المحتوى أو رفعه أو مشاركته، بما فيها تطبيقات إنشاء المحتوى بالذكاء الاصطناعي، يجب أن تتضمن وسيلة لتصفية المواد غير اللائقة، وآلية للإبلاغ عن المحتوى المسيء والرد في وقت مناسب، وإمكانية حجب المستخدمين المسيئين، وبيانات تواصل منشورة.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 1.2 User-Generated Content",
+        "name_ar": "إرشادات المراجعة، البند 1.2",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "A method for filtering objectionable material from being posted to the app / A mechanism to report offensive content and timely responses to concerns / The ability to block abusive users from the service / Published contact information so users can easily reach you",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-04",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Apple: metadata must be accurate and restrained",
+      "title_ar": "آبل: بيانات الصفحة يجب أن تكون دقيقة ومنضبطة",
+      "en": "App names are limited to 30 characters, screenshots must show the app in use, and metadata must not carry prices, promotional terms, other apps' names or trademarked terms to game search. Metadata must be suitable for all audiences.",
+      "ar": "اسم التطبيق محدود بـ30 حرفًا، ولقطات الشاشة يجب أن تعرض التطبيق أثناء الاستخدام، ولا يجوز أن تتضمن بيانات الصفحة أسعارًا أو عبارات ترويجية أو أسماء تطبيقات أخرى أو علامات تجارية للتلاعب بالبحث. ويجب أن تكون البيانات مناسبة لكل الجماهير.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 2.3 Accurate Metadata",
+        "name_ar": "إرشادات المراجعة، البند 2.3",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "App names must be limited to 30 characters. Metadata such as app names, subtitles, screenshots, and previews should not include prices, terms, or descriptions that are not specific to the metadata type.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-05",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Apple: age rating and local content ratings",
+      "title_ar": "آبل: التصنيف العمري والتصنيفات المحلية",
+      "en": "Answer the age-rating questions honestly. Where an app carries media that needs content ratings or warnings, the developer is responsible for meeting the local requirements of each territory where the app is available.",
+      "ar": "أجب عن أسئلة التصنيف العمري بصدق. وإذا كان التطبيق يعرض وسائط تحتاج تصنيفًا أو تحذيرات محتوى، فالمطور مسؤول عن استيفاء المتطلبات المحلية في كل بلد يتاح فيه التطبيق.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 2.3.6",
+        "name_ar": "إرشادات المراجعة، البند 2.3.6",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "If your app includes media that requires the display of content ratings or warnings (such as films, music, games, etc.), you are responsible for complying with local requirements in each territory where your app is available.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-06",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Apple: digital features go through in-app purchase",
+      "title_ar": "آبل: الميزات الرقمية عبر الشراء داخل التطبيق",
+      "en": "Unlocking features or functionality inside the app (subscriptions, credits, levels, premium content) must use in-app purchase; apps may not use their own unlock mechanisms such as license keys or QR codes.",
+      "ar": "فتح ميزات أو وظائف داخل التطبيق (الاشتراكات، الأرصدة، المستويات، المحتوى المدفوع) يجب أن يتم عبر الشراء داخل التطبيق، ولا يجوز استخدام آليات فتح خاصة مثل مفاتيح الترخيص أو رموز QR.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 3.1.1 In-App Purchase",
+        "name_ar": "إرشادات المراجعة، البند 3.1.1",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "If you want to unlock features or functionality within your app ... you must use in-app purchase. Apps may not use their own mechanisms to unlock content or functionality, such as license keys, augmented reality markers, QR codes, cryptocurrencies and cryptocurrency wallets, etc.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-07",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Apple: account deletion and no forced login",
+      "title_ar": "آبل: حذف الحساب وعدم فرض تسجيل الدخول",
+      "en": "If the app supports account creation it must also offer account deletion inside the app. Apps may not require personal information to function except where it is directly relevant to core functionality or required by law.",
+      "ar": "إذا كان التطبيق يتيح إنشاء حساب فيجب أن يتيح حذف الحساب من داخل التطبيق. ولا يجوز إلزام المستخدم ببيانات شخصية للعمل إلا إذا كانت مرتبطة مباشرة بالوظيفة الأساسية أو مطلوبة قانونًا.",
+      "source": {
+        "name_en": "Apple App Store Review Guidelines, 5.1.1(v) Account Sign-In",
+        "name_ar": "إرشادات المراجعة، البند 5.1.1(v)",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "quote": "If your app supports account creation, you must also offer account deletion within the app.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-08",
+      "market": "ALL",
+      "area": "localization",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Apple: Arabic metadata is supported, English is the default in these storefronts",
+      "title_ar": "آبل: بيانات الصفحة بالعربية مدعومة، والإنجليزية هي الافتراضية في هذه المتاجر",
+      "en": "Arabic is one of the languages App Store Connect accepts for metadata. Apple lists the default language for Saudi Arabia, the UAE and Egypt as English (U.K.), with Arabic as an additional supported language, so without an Arabic localization users in those markets see your English text.",
+      "ar": "العربية إحدى اللغات التي يقبلها App Store Connect لبيانات الصفحة. وتذكر آبل أن اللغة الافتراضية لمتاجر السعودية والإمارات ومصر هي الإنجليزية (المملكة المتحدة)، والعربية لغة إضافية مدعومة، أي أن المستخدم في هذه الأسواق يرى نصك الإنجليزي إن لم تضف توطينًا عربيًا.",
+      "source": {
+        "name_en": "Apple App Store Connect - App Store localizations (supported languages and storefront default languages)",
+        "name_ar": "App Store Connect - توطينات متجر التطبيقات (اللغات المدعومة واللغة الافتراضية لكل متجر)",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations/",
+        "quote": "SAU | Saudi Arabia | English (U.K.) | Arabic ... ARE | United Arab Emirates | English (U.K.) | Arabic ... EGY | Egypt | English (U.K.) | Arabic, French",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-09",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "blocker",
+      "applies_to": "app",
+      "title_en": "Google Play: the Data safety form is mandatory",
+      "title_ar": "جوجل بلاي: نموذج أمان البيانات إلزامي",
+      "en": "Every developer with an app on Google Play must complete the Data safety form, including apps that collect nothing, and must have a privacy policy. Declarations must cover data collected by third-party SDKs too, and a mismatch with app behaviour can lead to enforcement.",
+      "ar": "كل مطور لديه تطبيق على جوجل بلاي يجب أن يكمل نموذج أمان البيانات، بما في ذلك التطبيقات التي لا تجمع شيئًا، وأن يكون لديه سياسة خصوصية. ويجب أن تشمل الإفصاحات البيانات التي تجمعها حزم SDK الخارجية، وأي تعارض مع سلوك التطبيق قد يؤدي إلى إجراء.",
+      "source": {
+        "name_en": "Google Play Console Help - Provide information for Google Play's Data safety section",
+        "name_ar": "مساعدة Play Console - تقديم معلومات قسم أمان البيانات",
+        "url": "https://support.google.com/googleplay/android-developer/answer/10787469",
+        "quote": "All developers that have an app published on Google Play must complete the Data safety form ... Even developers with apps that do not collect any user data must complete this form and provide a link to their privacy policy.",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-10",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "risk",
+      "applies_to": "app",
+      "title_en": "Google Play: metadata policy",
+      "title_ar": "جوجل بلاي: سياسة بيانات الصفحة",
+      "en": "Titles, icons and descriptions must be honest, relevant and suitable for all audiences: no misleading claims, no emojis or repeated special characters in the title, no all-caps, no ranking or price claims, and a title of 30 characters or less.",
+      "ar": "العناوين والأيقونات والأوصاف يجب أن تكون صادقة وملائمة ومناسبة لكل الجماهير: لا ادعاءات مضللة، ولا إيموجي أو رموز متكررة في العنوان، ولا كتابة بحروف كبيرة بالكامل، ولا ادعاءات ترتيب أو أسعار، وأن يكون العنوان 30 حرفًا أو أقل.",
+      "source": {
+        "name_en": "Google Play Developer Policy - Metadata",
+        "name_ar": "سياسة مطوري جوجل بلاي - بيانات الصفحة",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9898842",
+        "quote": "Your app title must be 30 characters or less. Don't use text or image in the app title, icon, or developer name that indicate store performance or ranking, price or promotional information",
+        "quote_lang": "en"
+      }
+    },
+    {
+      "id": "ALL-11",
+      "market": "ALL",
+      "area": "stores",
+      "severity": "advisory",
+      "applies_to": "app",
+      "title_en": "Google Play lists no extra country requirements for these three markets",
+      "title_ar": "جوجل بلاي لا يدرج متطلبات دولة إضافية لهذه الأسواق الثلاث",
+      "en": "Google's page on requirements for distributing apps in specific countries and regions lists Brazil, the EU and others, and carries no Saudi, UAE or Egypt section when this pack was checked. Play adds no extra gate for these markets; the regulator rules still apply through the local-law obligation.",
+      "ar": "صفحة جوجل عن متطلبات التوزيع في دول ومناطق محددة تذكر البرازيل والاتحاد الأوروبي وغيرهما، ولا تحتوي قسمًا للسعودية أو الإمارات أو مصر عند التحقق من هذه الحزمة. أي أن جوجل بلاي لا يضيف بوابة إضافية لهذه الأسواق، وتبقى قواعد الجهات التنظيمية سارية عبر الالتزام بالقانون المحلي.",
+      "source": {
+        "name_en": "Google Play Console Help - Requirements for distributing apps in specific countries/regions",
+        "name_ar": "مساعدة Play Console - متطلبات توزيع التطبيقات في دول ومناطق محددة",
+        "url": "https://support.google.com/googleplay/android-developer/answer/6223646",
+        "quote": "To distribute your apps in certain countries or regions, you may need to complete additional requirements to comply with regulatory authorities.",
+        "quote_lang": "en"
+      },
+      "note_en": "Checked 2026-12-03: the page's country sections did not include SA, AE or EG.",
+      "note_ar": "تم التحقق في 2026-12-03: أقسام الدول في الصفحة لم تشمل السعودية أو الإمارات أو مصر."
+    }
+  ]
+}

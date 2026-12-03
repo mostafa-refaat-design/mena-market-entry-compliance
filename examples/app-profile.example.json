@@ -1,0 +1,65 @@
+{
+  "product": {
+    "name": "Wasal",
+    "kind": "app",
+    "markets": ["SA", "AE", "EG"],
+    "entity_countries": ["AE"],
+    "features": {
+      "voip_pstn": true,
+      "user_generated_content": true,
+      "accounts": true,
+      "in_app_payments": true,
+      "direct_marketing": true,
+      "health_data": false
+    }
+  },
+  "services": {
+    "vvsp_permit": false,
+    "voip_licence": {"AE": false}
+  },
+  "privacy": {
+    "policy_url": "https://example.com/privacy",
+    "consent_flow": true,
+    "consent_withdrawal": true,
+    "consent_records": true,
+    "breach_process": true,
+    "records_of_processing": true,
+    "dpo_appointed": false,
+    "retention_policy": true,
+    "controller_licence": {"EG": false},
+    "local_representative": {"EG": false},
+    "marketing_optout": true
+  },
+  "devices": {
+    "radio": false,
+    "type_approval": {"SA": false, "AE": false, "EG": false},
+    "tar_mark": false,
+    "arabic_manual": false,
+    "arabic_label": false,
+    "imei_registered": false
+  },
+  "commerce": {
+    "sells_goods": true,
+    "commercial_register": {"SA": false},
+    "invoice": true,
+    "returns_policy": true,
+    "arabic_product_data": false
+  },
+  "stores": {
+    "apple": {
+      "listed": true,
+      "title": "Wasal - local delivery",
+      "localizations": ["en"],
+      "age_rating_answered": true,
+      "account_deletion": true,
+      "ugc_moderation": true,
+      "iap_used": true
+    },
+    "google": {
+      "listed": true,
+      "title": "Wasal - local delivery",
+      "localizations": ["en", "ar"],
+      "data_safety_completed": true
+    }
+  }
+}
