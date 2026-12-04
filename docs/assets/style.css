@@ -88,3 +88,19 @@ footer p{max-width:72ch;margin:0 0 var(--s2)}
   section>h2{font-size:1.5rem}
   .stats{gap:var(--s4)}
 }
+
+/* Narrow phones: rule id + severity badge on one line, title underneath. */
+@media (max-width:560px){
+  .top .wrap{height:56px}
+  .brand{font-size:1rem}
+  .lang{font-size:.875rem;padding:6px 14px}
+  .rule-head{gap:var(--s2);align-items:center}
+  .rid{order:1}
+  .sev{order:2;margin-inline-start:auto}
+  .rule h3{order:3;flex:1 1 100%;font-size:1rem;margin-top:var(--s2)}
+  .stats{font-size:.8125rem}
+  .stats b{font-size:1.25rem}
+  .toc a{padding:7px 12px;font-size:.8125rem}
+  blockquote{font-size:.875rem;padding:var(--s3)}
+  pre{padding:var(--s3);font-size:.75rem}
+}
